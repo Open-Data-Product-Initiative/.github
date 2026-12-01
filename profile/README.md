@@ -1,29 +1,37 @@
-## Open Data Product Specification
+# Open Data Product Initiative
 
-ODPS is a vendor-neutral, open-source machine-readable data product metadata model. It defines the objects and attributes of data products, making data more understandable and accessible.
+We develop open, vendor-neutral specifications and tools that help organizations describe, discover, connect, and manage data products. Our goal is to make data products understandable to people, software, and AI agents, while connecting them to business needs and measurable outcomes.
 
+![Open Data Product Initiative](https://opendataproducts.org/images/social.png)
 
-![Open Data Product Specification](https://opendataproducts.org/images/social.png)
+**Open** refers to the standards. Data products described with them can be open, restricted, or commercial.
 
-Read more from https://opendataproducts.org/
+[Explore OpenDataProducts.org](https://opendataproducts.org/) · [Browse the knowledge base](https://github.com/Open-Data-Product-Initiative/odps-knowledge-base) · [Get involved](https://github.com/Open-Data-Product-Initiative/governance)
 
-## Technical Charter
+## The standards family
 
-This Charter sets forth the responsibilities and procedures for technical contribution to, and
-oversight of, the Open Data Product Specification open source project, which has been
-established as Open Data Product Specification a Series of LF Projects, LLC (the “Project”). LF
-Projects, LLC (“LF Projects”) is a Delaware series limited liability company. All contributors
-(including committers, maintainers, and other technical positions) and other participants in the
-Project (collectively, “Collaborators”) must comply with the terms of this Charter
+Each specification addresses a different part of data product management. They can be used together or separately.
 
-![Full Technical Charter](https://github.com/Open-Data-Product-Initiative/.github/blob/main/profile/Technical-Charter-5-14-2024.pdf.pdf)
+| Specification | Purpose | Repository |
+| --- | --- | --- |
+| **Open Data Product Specification (ODPS)** | Describe an individual data product, including its access, governance, and business context. | [ODPS 4.1](https://github.com/Open-Data-Product-Initiative/v4.1) · [ODPS 4.2](https://github.com/Open-Data-Product-Initiative/v4.2) |
+| **Open Data Product Catalogs (ODPC)** | Organize products and related portfolio objects, such as use cases, objectives, and KPIs. | [ODPC 1.1](https://github.com/Open-Data-Product-Initiative/odpc-v1.1) |
+| **Open Data Product Graphs (ODPG)** | Describe relationships between products, business objectives, policies, and other assets. | [ODPG 1.0](https://github.com/Open-Data-Product-Initiative/odpg-v1.0) |
+| **Open Data Products Vocabulary (ODPV)** | Provide shared terms and interoperability profiles across the family. | [ODPV 1.1](https://github.com/Open-Data-Product-Initiative/odpv-v1.1) |
+| **Data Product Recipe Specification (ODPR)** | Describe reusable, machine-readable workflows for data product work. | [ODPR](https://github.com/Open-Data-Product-Initiative/odpr-v1.0) |
 
-## Maintainers
+The [Open Data Product Harness (ODPH)](https://github.com/Open-Data-Product-Initiative/odph-v1.0) is a draft specification for a change package connecting a business need, graph work, and evidence. The [ODPS semantics repository](https://github.com/Open-Data-Product-Initiative/semantics) contains development work on data semantics. Check each repository for its current status and compatibility details.
 
-**Current maintainers:** 
-- Jarkko Moilanen, since Dec 2021 (initial commit)
-- Manfred Sorg, since Feb 2025
+## Tools and guidance
 
-**Past maintainers:** 
-- Jussi Niilahti
+- [Open Data Products Python SDK](https://github.com/Open-Data-Product-Initiative/odp-agent-sdk) — create and validate specifications, work with catalogs and graphs, and use CLI and AI-agent workflows. Install with `pip install open-data-products`.
+- [Data Product Operating Framework](https://github.com/Open-Data-Product-Initiative/framework) — a draft operating model for directing, defining, operating, and assuring data products, with guidance on using the standards together.
+- [Knowledge base](https://github.com/Open-Data-Product-Initiative/odps-knowledge-base) — practical documentation and learning resources.
 
+## Governance and participation
+
+The [Technical Charter](https://github.com/Open-Data-Product-Initiative/governance/blob/main/CHARTER.md) governs the ODPS Project. The scope of formal authority over the other specifications remains to be clarified. The [governance repository](https://github.com/Open-Data-Product-Initiative/governance) contains the Technical Steering Committee information, proposals, decisions, and roadmap.
+
+Found a problem or have an idea? Open an issue or propose a pull request in the relevant repository. For cross-project governance or enhancement proposals, start in the [governance repository](https://github.com/Open-Data-Product-Initiative/governance/issues).
+
+ODPS was originally created by Jarkko Moilanen and Jussi Niilahti. See the [membership and maintainers record](https://github.com/Open-Data-Product-Initiative/governance/blob/main/tsc/MEMBERS.md) for documented maintainer information.
