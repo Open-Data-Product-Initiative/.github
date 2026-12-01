@@ -4,7 +4,7 @@ The **Open Data Product Specification (ODPS)** is an open, vendor-neutral, machi
 
 The Open Data Product Initiative develops ODPS alongside complementary specifications and tools for managing data product portfolios, relationships, vocabulary, and workflows.
 
-![Open Data Product Initiative](https://opendataproducts.org/images/social.png)
+![AI Agent First Standards for Data Products](https://raw.githubusercontent.com/Open-Data-Product-Initiative/.github/main/profile/odps-standards.png)
 
 **Open** refers to the standards. Data products described with them can be open, restricted, or commercial.
 
