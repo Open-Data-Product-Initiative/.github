@@ -34,6 +34,8 @@ The [Open Data Product Harness (ODPH)](https://opendataproducts.org/odph-v1.0/) 
 
 The [Technical Charter](https://github.com/Open-Data-Product-Initiative/governance/blob/main/CHARTER.md) governs the ODPS Project. The scope of formal authority over the other specifications remains to be clarified. The [governance site](https://opendataproducts.org/governance/) contains the Technical Steering Committee information, proposals, decisions, and roadmap.
 
+**Help shape the standards.** We invite organizations that build, use, or support data products to bring their experience to the Technical Steering Committee (TSC) and the wider governance community. [Explore TSC participation and express your interest](https://opendataproducts.org/governance/tsc/join/). The expanded membership model is a draft; an expression of interest does not itself confer an appointment or voting rights.
+
 Found a problem or have an idea? Open an issue or propose a pull request in the relevant repository. For cross-project governance or enhancement proposals, start in the [governance repository](https://github.com/Open-Data-Product-Initiative/governance/issues).
 
 ODPS was originally created by Jarkko Moilanen and Jussi Niilahti. See the [membership and maintainers record](https://github.com/Open-Data-Product-Initiative/governance/blob/main/tsc/MEMBERS.md) for documented maintainer information.
