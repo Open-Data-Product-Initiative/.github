@@ -1,12 +1,14 @@
-# Open Data Product Initiative
+# Open Data Product Specification (ODPS)
 
-We develop open, vendor-neutral specifications and tools that help organizations describe, discover, connect, and manage data products. Our goal is to make data products understandable to people, software, and AI agents, while connecting them to business needs and measurable outcomes.
+The **Open Data Product Specification (ODPS)** is an open, vendor-neutral, machine-readable metadata model for describing data products. It provides a common way to describe what a data product offers, how it can be accessed and governed, and how it supports business goals. This helps people, software, and AI agents discover and work with data products across tools and organizations.
+
+The Open Data Product Initiative develops ODPS alongside complementary specifications and tools for managing data product portfolios, relationships, vocabulary, and workflows.
 
 ![Open Data Product Initiative](https://opendataproducts.org/images/social.png)
 
 **Open** refers to the standards. Data products described with them can be open, restricted, or commercial.
 
-[Explore OpenDataProducts.org](https://opendataproducts.org/) · [Browse the knowledge base](https://github.com/Open-Data-Product-Initiative/odps-knowledge-base) · [Get involved](https://github.com/Open-Data-Product-Initiative/governance)
+[Explore ODPS](https://opendataproducts.org/) · [How-to guides and examples](https://opendataproducts.org/howto/) · [Get involved](https://github.com/Open-Data-Product-Initiative/governance)
 
 ## The standards family
 
@@ -26,7 +28,7 @@ The [Open Data Product Harness (ODPH)](https://github.com/Open-Data-Product-Init
 
 - [Open Data Products Python SDK](https://github.com/Open-Data-Product-Initiative/odp-agent-sdk) — create and validate specifications, work with catalogs and graphs, and use CLI and AI-agent workflows. Install with `pip install open-data-products`.
 - [Data Product Operating Framework](https://github.com/Open-Data-Product-Initiative/framework) — a draft operating model for directing, defining, operating, and assuring data products, with guidance on using the standards together.
-- [Knowledge base](https://github.com/Open-Data-Product-Initiative/odps-knowledge-base) — practical documentation and learning resources.
+- [How-to guides and knowledge base](https://opendataproducts.org/howto/) — practical FAQs, examples, SDK guides, and learning resources.
 
 ## Governance and participation
 
